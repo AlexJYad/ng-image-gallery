@@ -1,8 +1,0 @@
-.image-item {
-  border-radius: 10px;
-}
-
-.highlighted {
-  outline: 5px solid rgba(70, 180, 6, 0.7);
-  outline-offset: -5px; /* внутрь, имитирует inset */
-}
