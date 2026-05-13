@@ -1,1 +1,2 @@
-<img [src]="image().url" [alt]="image().alt" class="image-item" />
+<img [src]="image().url" [alt]="image().alt" class="image-item" [class.highlighted]="highlighted()"
+   (click)="toggleHighlight()" />

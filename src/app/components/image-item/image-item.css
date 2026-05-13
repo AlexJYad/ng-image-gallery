@@ -2,6 +2,7 @@
   border-radius: 10px;
 }
 
-.is-highlighted {
-  border: 5px solid rgba(70, 180, 6, 0.803);
+.highlighted {
+  outline: 5px solid rgba(70, 180, 6, 0.7);
+  outline-offset: -5px; /* внутрь, имитирует inset */
 }

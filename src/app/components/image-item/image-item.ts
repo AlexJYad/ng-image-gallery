@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, input, ChangeDetectionStrategy, signal } from '@angular/core';
 import { Image } from '../../models/image.model';
 
 @Component({
@@ -6,12 +6,19 @@ import { Image } from '../../models/image.model';
   imports: [],
   templateUrl: './image-item.html',
   styleUrl: './image-item.css',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ImageItem {
   image = input.required<Image>();
-  isHilighted = false;
+  isHighlighted = input<boolean>(false);
+
+  protected highlighted = signal(false);
+
+  ngOnInit() {
+    this.highlighted.set(this.isHighlighted());
+  }
 
   toggleHighlight() {
-    this.isHilighted = !this.isHilighted;
+    this.highlighted.set(!this.highlighted());
   }
 }
