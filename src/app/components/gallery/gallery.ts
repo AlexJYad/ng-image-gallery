@@ -10,7 +10,7 @@ import { Image } from '../../models/image.model';
 })
 export class Gallery {
   images = signal<Image[]>([
-    { id: '1', url: 'https://picsum.photos/id/220/300/400', alt: 'img1' },
+    { id: '1', url: 'https://picsum.photos/id/220/600/800', alt: 'img1' },
     { id: '2', url: 'https://picsum.photos/id/221/300/400', alt: 'img2' },
     { id: '3', url: 'https://picsum.photos/id/222/300/400', alt: 'img3' },
     { id: '4', url: 'https://picsum.photos/id/223/300/400', alt: 'img4' },
